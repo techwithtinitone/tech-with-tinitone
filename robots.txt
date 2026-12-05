@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /tech-with-tinitone/bookmarks/
+Disallow: /tech-with-tinitone/search/
+
+Sitemap: https://techwithtinitone.github.io/tech-with-tinitone/sitemap.xml

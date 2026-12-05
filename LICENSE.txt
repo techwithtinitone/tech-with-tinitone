@@ -1,0 +1,44 @@
+Copyright (c) 2026 Tech With TiniTone. All rights reserved.
+
+PROPRIETARY AND CONFIDENTIAL
+
+This software, website and all associated materials — including but not
+limited to source code, written content, tutorials, learning paths, labs,
+quizzes, interview questions, projects, cheat sheets, designs, graphics,
+logos and the compiled website generated from them (together, the "Work") —
+are the exclusive property of Tech With TiniTone and are protected by
+copyright and other intellectual property laws, including the Intellectual
+Property Act No. 36 of 2003 of Sri Lanka and international treaties such as
+the Berne Convention.
+
+NO LICENCE IS GRANTED. Except as expressly permitted below, you may not, in
+whole or in part, by any means:
+
+  - copy, reproduce, download in bulk, scrape or mirror the Work;
+  - republish, redistribute, sell, sublicense, rent or lend the Work;
+  - modify, translate, adapt or create derivative works from the Work;
+  - use the Work to create a competing website, course, video, book,
+    dataset or other product, including training or fine-tuning machine
+    learning models;
+  - remove or alter any copyright, trademark or other proprietary notice.
+
+LIMITED PERMISSION. Visitors may view the website in a web browser for their
+own personal, non-commercial learning, and may type or copy individual code
+examples shown in tutorials into their own projects for the purpose of
+following along. This permission does not extend to republishing tutorials,
+lessons or other written content anywhere.
+
+Any other use requires prior written permission from Tech With TiniTone.
+Requests: techwithtinitone@gmail.com
+
+Unauthorised use of the Work may result in civil and criminal liability.
+Tech With TiniTone reserves the right to enforce its rights, including by
+issuing takedown notices and taking legal action against infringers.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL TECH WITH TINITONE BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE WORK.
+
+Third-party product names and trademarks (for example Docker, Kubernetes,
+Terraform, AWS, Azure and Google Cloud) belong to their respective owners and
+are used for identification only.
